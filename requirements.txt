@@ -1,0 +1,23 @@
+# Advanced Web Scraper - Requirements
+# ===================================
+# Only ACTUAL dependencies used in the project
+
+# Web scraping and HTML parsing
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+
+# Browser automation
+selenium>=4.15.0
+
+# Standard library modules used (no installation needed):
+# - re (regular expressions)
+# - urllib.parse (URL parsing)
+# - csv (CSV file handling)
+# - os (operating system interface)
+# - time (time-related functions)
+# - typing (type hints)
+
+# Development and testing (optional)
+# pytest>=7.4.0  # For unit testing
+# black>=23.7.0  # For code formatting
